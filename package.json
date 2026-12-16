@@ -9,8 +9,8 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@clerk/nextjs": "^4.29.7",
-    "next": "14.1.0",
+    "@clerk/nextjs": "^7.15.1",
+    "next": "16.5.2",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
@@ -20,7 +20,7 @@
     "@types/react-dom": "latest",
     "autoprefixer": "latest",
     "eslint": "latest",
-    "eslint-config-next": "14.1.0",
+    "eslint-config-next": "14.2.35",
     "postcss": "latest",
     "tailwindcss": "latest",
     "typescript": "latest"
